@@ -3,7 +3,7 @@ import placeholderPropertyObj from "./properties/placeholderPropertyObject.js"
 
 
 
-function getPropertyHtml(propertyArr){
+function getPropertyHtml(propertyArr = [placeholderPropertyObj] ){
      return propertyArr.map(property => {
         const {propertyLocation, priceGBP, roomsM2, comment, image} = property
         const totalRoomSizeM2 = roomsM2.reduce((total, current) => total + current )
